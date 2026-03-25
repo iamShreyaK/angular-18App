@@ -1,0 +1,20 @@
+<div class="row">
+  <div class="col-3">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, sit?</p>
+  <button class="btn btn-primary" (click)="checkData('roles')">Check</button>
+  <button class="btn btn-secondary" (click)="checkData('post')">Check</button>
+  
+</div>
+  <div *ngIf="check">
+    <div class="col-3" *ngIf="roles">
+    <p><strong>Roles</strong>Repellendus impedit eius at delectus earum accusamus consequatur soluta sequi.</p>
+  <button class="btn btn-primary" 
+  [ngClass]="roles ? 'btn-success' : 'btn-danger'">Check</button>
+  </div>
+  <div class="col-3" *ngIf="!roles">
+    <p><strong>Designation</strong>Illo nam labore ullam aut ad obcaecati sint deleniti cumque? Aqquire di serrnm.</p>
+  <button class="btn btn-primary"
+  [ngClass]="!roles ? 'btn-danger' : 'btn-primary'">Check</button>
+  </div>
+  </div>
+</div>
